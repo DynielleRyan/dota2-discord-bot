@@ -1,0 +1,25 @@
+{
+  "name": "dota2-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that tracks Dota 2 matches for friends",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.13.0",
+    "axios": "^1.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "dota2",
+    "gaming"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
